@@ -1,0 +1,11 @@
+﻿name: matcher
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - scikit-learn
+  - matplotlib
+  - pytest
+  - pip
+  - pip:
+      - python-Levenshtein

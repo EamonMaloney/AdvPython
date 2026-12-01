@@ -1,0 +1,5 @@
+﻿name1	name2	exact	jaccard	levenshtein
+Joe	Joe	1.0	1.0	1.0
+Joe	Mary	0.0	0.0	0.0
+Jon	John	0.0	0.75	0.75
+Joe	joe	0.0	1.0	1.0

@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# IDE / OS
+.idea/
+__MACOSX/
+.DS_Store
+
+# Generated results
+data/results-*.tsv
+
+# Scratch
+explorer.py
+
+# Full dataset
+data/annotated-index.tsv
